@@ -1,0 +1,43 @@
+{
+ "findings": [
+  [
+   "A one-line rule beats every AI team",
+   "Passing on exactly what you were asked for costs 4.10 per item sold, and a tuned rule costs 3.63. The best AI team costs 8.54, the worst 118."
+  ],
+  [
+   "They order again what is already on its way",
+   "Of 2,442 big orders the AI teams placed, 1,499 came when that company already had five weeks of goods in stock or coming. One Qwen distributor wrote that it owed 32,216 units and had 41,782 in transit, and ordered 13,240 more. Customers were buying about 240 a week."
+  ],
+  [
+   "People do this too, but less",
+   "The average player from a famous 1989 experiment, played here by a formula, forgets part of what is on the way. It costs 7.39: worse than the simple rules, better than all 11 AI set-ups."
+  ],
+  [
+   "Talking helped the worst teams",
+   "Letting neighbours write to each other cut Qwen's cost from 118.42 to 42.20, and on all 6 products. The mixed team went from 61.07 to 22.34. Gemma got worse, from 50.84 to 60.08."
+  ],
+  [
+   "Showing everyone the real sales is no cure",
+   "It is the textbook fix. It helped Qwen (118.42 to 92.94) and Gemma a little (50.84 to 45.90), and made Granite worse (9.57 to 15.02). None of them came near the simple rules."
+  ],
+  [
+   "The cheapest AI team hardly reacts",
+   "Granite looks best because it picks an order size and mostly sticks to it: when neighbours could talk, none of its 24 seats ever used more than two sizes after the first weeks. That keeps the chain calm, but only 81% of customers got their goods on time."
+  ]
+ ],
+ "how": [
+  "Four companies stand in a row: shop, warehouse, distributor, factory. Each week each one decides how much to order from the next. An order takes a week to arrive, the goods two more. This is the beer game, a classic from MIT.",
+  "Customer demand is real: 40 weeks of sales of 6 products from a British online shop, 2010 to 2011 (UCI Online Retail).",
+  "A unit in stock costs 0.50 a week and a unit owed to a customer costs 1.00. The figure compared is total cost divided by units customers wanted.",
+  "Each AI player sees its own books and gets the same rules in plain words, including that goods ordered earlier are still coming. In some games all four also see the shop's real sales, or can write to their neighbours.",
+  "The tuned rule's four numbers were chosen on 40 other products. The prompts were settled on practice products. These six were played once.",
+  "Limits: small open models (3 to 4 billion parameters), 6 products, one game each. Costs vary a lot between products, so small differences between teams mean little. No order can be larger than 40 normal weeks, and some hit that ceiling."
+ ],
+ "start": {
+  "team": 2,
+  "mode": "quiet",
+  "item": 4,
+  "week": 23
+ },
+ "headline": "The best AI team cost 8.54 per item sold. Simply passing each order on cost 4.10."
+}
