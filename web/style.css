@@ -1,0 +1,25 @@
+@font-face{font-family:Shoulders;src:url(fonts/shoulders.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Franklin;src:url(fonts/franklin.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--ground:#d9ded6;--ink:#17231f;--soft:#46534e;--paper:#eef1ea;--shop:#f0b414;--warehouse:#e0522a;--distributor:#1c68ab;--factory:#12604a;--ribs:repeating-linear-gradient(90deg,transparent 0 9px,rgba(0,0,0,.13) 9px 11px,transparent 11px 14px,rgba(255,255,255,.16) 14px 16px);color-scheme:light}
+*{box-sizing:border-box}html{background:var(--ground);color:var(--ink);font:400 1.03rem/1.5 Franklin,"Helvetica Neue",sans-serif;-webkit-text-size-adjust:100%}
+body{margin:0 auto;max-width:76rem;padding:0 clamp(1rem,4vw,3rem)}
+h1,h2,h3{font-family:Shoulders,Impact,sans-serif;margin:0;line-height:.95;font-weight:800}
+header{padding:clamp(1rem,4vw,2.4rem) 0 1.6rem}h1{font-size:clamp(5rem,24vw,17rem);font-weight:900;letter-spacing:-.015em;color:#fff;background:var(--ribs),var(--warehouse);padding:.02em .09em .2em;margin:0 0 1.2rem;line-height:.9}
+h2{font-size:clamp(2.3rem,6vw,3.7rem);margin-bottom:1rem}h3{font-size:1.6rem}
+p{margin:0 0 .8rem;max-width:64ch}.lead{font-size:clamp(1.12rem,2.3vw,1.45rem);line-height:1.4}a{color:inherit;text-underline-offset:.18em}
+section{padding:clamp(1.6rem,5vw,3.2rem) 0}:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.pick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem;margin-bottom:1rem}label{font-weight:650;display:grid;gap:.2rem;font-size:.95rem}
+select{font:500 1.03rem/1.2 Franklin,sans-serif;color:var(--ink);border:0;border-radius:0;min-height:50px;width:100%;appearance:none;padding:.6rem 2.1rem .6rem .8rem;text-overflow:ellipsis;background:var(--paper) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%2317231f' stroke-width='2'/%3E%3C/svg%3E") no-repeat right .8rem center;box-shadow:inset 0 -3px 0 var(--ink)}
+#score{font-size:1.15rem;font-weight:500;max-width:none}
+#waves{background:var(--paper);padding:.2rem 0 .4rem;touch-action:pan-y;cursor:ew-resize;user-select:none;-webkit-user-select:none}#waves svg{display:block;width:100%;height:auto}#waves text{font:600 15px Franklin,sans-serif;fill:var(--ink)}#waves .n{font:800 21px Shoulders,sans-serif}
+#yard{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.8rem;margin-top:.8rem}
+.co{background:var(--paper);display:flex;flex-direction:column}.co header{padding:.55rem .8rem .65rem;color:#fff}.co header h3{color:inherit}.co.shop header{color:var(--ink)}
+.co .in{padding:.8rem;display:grid;gap:.55rem;align-content:start}.boxes{display:flex;flex-wrap:wrap;gap:3px;min-height:17px;align-content:start}.boxes i{width:15px;height:15px}.boxes .no{background:none!important;box-shadow:inset 0 0 0 2px #a3102a}
+.co dl{display:grid;grid-template-columns:1fr auto;margin:0;gap:.1rem .6rem;font-variant-numeric:tabular-nums}.co dt{color:var(--soft)}.co dd{margin:0;font-weight:700;text-align:right}.co .late{color:#a3102a}
+.co p{margin:0;font-size:.98rem;line-height:1.42;overflow-wrap:anywhere}.co small{font-size:.95rem;color:var(--soft);font-weight:600;display:block}
+.bar{display:grid;grid-template-columns:minmax(12rem,21rem) 1fr;gap:.2rem 1.2rem;align-items:center;padding:.4rem 0}.bar span{font-weight:550;line-height:1.25}.bar span small{display:block;font-weight:400;font-size:.95rem;color:var(--soft)}
+.bar div{display:flex;align-items:center;gap:.6rem}.bar i{height:34px;background:var(--ribs),var(--distributor);min-width:3px}.bar.mix i{background-color:var(--warehouse)}.bar.rule i{background-color:var(--factory)}.bar b{font:800 1.55rem/1 Shoulders,sans-serif}
+.group{font:800 1.7rem/1 Shoulders,sans-serif;margin:1.5rem 0 .3rem}.finding{border-top:3px solid var(--ink);padding:.9rem 0 1.2rem;margin-top:1rem}.finding p{margin:.35rem 0 0}.finding h3{line-height:1.05}
+.prose{columns:2;column-gap:3rem}.prose p{break-inside:avoid}footer{padding:1rem 0 3rem}
+@media (max-width:860px){#yard{grid-template-columns:repeat(2,minmax(0,1fr))}.prose{columns:1}}
+@media (max-width:620px){.pick{grid-template-columns:1fr}#yard{grid-template-columns:1fr;gap:.6rem}.bar{grid-template-columns:1fr}}
