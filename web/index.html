@@ -6,21 +6,23 @@
 <meta name="description" content="Four AI models run a shop, its warehouse, a distributor and a factory on real sales. Watch small changes in demand turn into huge swings.">
 <link rel="canonical" href="https://agreeablestructure95.github.io/bullwhip/">
 <meta property="og:title" content="Bullwhip"><meta property="og:description" content="Four AI models run a supply chain on real sales. How much do they blow up small changes in demand?"><meta property="og:image" content="https://agreeablestructure95.github.io/bullwhip/share.png"><meta property="og:url" content="https://agreeablestructure95.github.io/bullwhip/"><meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#d9ded6"><link rel="icon" href="icon.svg" type="image/svg+xml">
-<link rel="preload" href="fonts/shoulders.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/franklin.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="data/results.json" as="fetch" crossorigin>
+<meta name="theme-color" content="#ff8fab"><link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/lilita.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/fredoka.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="data/results.json" as="fetch" crossorigin>
 <link rel="stylesheet" href="style.css"><script type="module" src="app.js"></script>
 </head>
 <body>
-<header><h1>Bullwhip</h1><p class="lead">Four AI models each run one company in a supply chain. Customers buy from the shop, the shop orders from the warehouse, and so on back to the factory. <span id="headline"></span></p></header>
 <main>
-  <section aria-labelledby="w"><h2 id="w">Watch the orders grow</h2>
-    <div class="pick"><label>Who runs it<select id="team"></select></label><label>What they can see<select id="mode"></select></label><label>Product<select id="item"></select></label></div>
-    <p id="score"></p>
-    <div id="waves" tabindex="0" role="slider" aria-label="Week" aria-valuemin="1"></div>
-    <div id="yard"></div>
+  <section class="table" aria-label="The supply chain, week by week">
+    <header><h1>Bullwhip</h1><p>Four AIs run four little companies in a row. Customers buy a little more or a little less each week. Watch what the factory ends up making.</p></header>
+    <canvas id="scene" role="img" aria-label="Four toy companies with their stock piled up in boxes"></canvas>
+    <div id="signs"></div>
+    <div class="crank"><button id="play" type="button">Play the weeks</button><button id="step" type="button" aria-label="Next week">+1</button><p id="week"></p></div>
   </section>
-  <section aria-labelledby="r"><h2 id="r">What it cost</h2><p>Storage and late-delivery costs per item customers asked for, averaged over <span id="n-items"></span> products. Shorter is better.</p><div id="bars"></div><div id="findings"></div></section>
-  <section aria-labelledby="h"><h2 id="h">How the game works</h2><div class="prose" id="how"></div></section>
+  <section class="toybox" aria-label="Choose the game"><div><h2>Who runs the companies?</h2><div id="team" role="group"></div></div><div><h2>What can they see?</h2><div id="mode" role="group"></div></div><div><h2>What do they sell?</h2><div id="item" role="group"></div></div></section>
+  <section class="reel" aria-labelledby="w"><h2 id="w">One small wave becomes a flood</h2><p id="score"></p><div id="waves" tabindex="0" role="slider" aria-label="Week" aria-valuemin="1"></div></section>
+  <section class="shelf" aria-labelledby="r"><h2 id="r">What each item really cost</h2><p>Storage and late deliveries, per item customers wanted, over <span id="n-items"></span> products. The bigger the tag, the bigger the waste. <span id="headline"></span></p><div id="tags"></div></section>
+  <section id="findings" aria-label="What I found"></section>
+  <section class="rules" aria-labelledby="h"><h2 id="h">The rules of the game</h2><div id="how"></div></section>
 </main>
 <footer><p>Built by <a href="https://agreeablestructure95.github.io/">Siddharth T. Selvan</a>. <a href="https://github.com/agreeablestructure95/bullwhip">Code, every raw game and the limits</a>. Sales: <a href="https://archive.ics.uci.edu/dataset/352/online+retail">Online Retail, UCI</a>, CC BY 4.0.</p></footer>
 <noscript><p>This page needs JavaScript. The results are also in the <a href="https://github.com/agreeablestructure95/bullwhip">README</a>.</p></noscript>

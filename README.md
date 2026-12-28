@@ -59,6 +59,6 @@ bullwhip/players.py  an AI model in a seat
 bullwhip/score.py    from raw games to the page
 ```
 
-Code: MIT. Sales: UCI Online Retail (Chen, 2015), CC BY 4.0. Typefaces: Big Shoulders and Libre Franklin, SIL Open Font License.
+Code: MIT. Sales: UCI Online Retail (Chen, 2015), CC BY 4.0. Typefaces: Lilita One and Fredoka, SIL Open Font License.
 
 Built by [Siddharth T. Selvan](https://agreeablestructure95.github.io/), with Claude as a coding assistant.
